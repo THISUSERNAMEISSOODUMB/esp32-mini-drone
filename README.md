@@ -6,4 +6,4 @@ I'm building a small quadcopter I can fly from my phone over Wi-Fi. I'm still pi
 
 The controller runs in a browser and simulates all four motor outputs. [Download the ZIP](https://github.com/THISUSERNAMEISSOODUMB/esp32-mini-drone/archive/refs/heads/main.zip), unzip it and open `index.html` to try it.
 
-The [ESP32 sketch](firmware/MiniDrone/MiniDrone.ino) compiles, but I haven't tested it on hardware yet. My first test will be getting live gyro readings from the MPU6050 on my phone.
+[ESP32 firmware](firmware/MiniDrone/MiniDrone.ino) · **Work in progress**
